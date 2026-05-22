@@ -1,0 +1,101 @@
+{
+  "report_metadata": {
+    "factory_name": "RHEMA DAIRY",
+    "report_type": "PANEER PRODUCTION REPORT",
+    "date": "20/10/2025",
+    "batch_no": "14/10 (MF)"
+  },
+  "input_ingredients": {
+    "raw_milk": {
+      "quantity_ltrs": 263,
+      "fat_percentage": 4.1,
+      "snf_percentage": 8.195,
+      "acidity": 0.144,
+      "ph": 6.51,
+      "temp_celsius": 5
+    },
+    "smp": {
+      "quantity_kg": 9,
+      "snf_percentage": 86
+    },
+    "skim_milk": {
+      "quantity_ltrs": 37,
+      "fat_percentage": 0.5,
+      "snf_percentage": 8.35,
+      "temp_celsius": 5
+    },
+    "cream": {
+       "quantity_ltrs": 0,
+       "fat_percentage": 68
+    },
+    "total_paneer_milk": {
+      "quantity_ltrs": 309,
+      "fat_percentage": 3.4,
+      "snf_percentage": 10.68,
+      "acidity": 0.144,
+      "ph": 6.34,
+      "temp_celsius": 6
+    }
+  },
+  "whey_production": {
+    "quantity_ltrs": 254,
+    "fat_percentage": 0.1,
+    "snf_percentage": 9.5,
+    "acidity": 0.117,
+    "ph": 5.68,
+    "temp_celsius": 6
+  },
+  "rework_details": {
+    "unsold_rework_used": {
+        "date_of_mnfr": "14/10/2025",
+        "batch_no": "MF 10/10",
+        "production_cost_per_kg": 267,
+        "qty_kg": 3,
+        "cost": 801
+    },
+    "cuttings_kg": 1.960,
+    "total_rework_kg": 4.960
+  },
+  "coagulant_details": {
+    "gm_per_liter": 5.4,
+    "quantity_kg": 1.800,
+    "solution_ltrs": 25,
+    "concentration_percentage": 8,
+    "temp_celsius": 80,
+    "coagulation_time_min": 7,
+    "holding_time_min": 2
+  },
+  "packing_details": {
+    "sku_200g": {
+      "nos": 48,
+      "total_kgs": 9.600
+    },
+    "sku_1000g": {
+      "nos": 61,
+      "total_kgs": 61
+    },
+    "total_packed_weight_kg": 70.600,
+    "rework_kg": 1.080,
+    "pkg_waste_kg": 0.398,
+    "expiry_date": "04/11/2025"
+  },
+  "manufacturing_particulars": {
+    "production_quantity_kg": 72.078,
+    "yield_percentage": 21.72,
+    "fat_percentage": 9,
+    "moisture_percentage": 56.6,
+    "dry_matter_percentage": 40,
+    "dry_matter_fat_percentage": 37,
+    "milk_heating_temp_celsius": 90,
+    "coagulation_temp_celsius": 85,
+    "pressing_time_min": 30,
+    "chilled_water_temp_celsius": 6,
+    "holding_time_hrs": 2.30,
+    "tablets_used_grams": 5.9
+  },
+  "production_team": {
+    "members": ["Athul", "Rafi", "Rahul", "Jishmon"],
+    "leader": "RAHUL RAJU",
+    "tally_entry_by": "Azad"
+  }
+}

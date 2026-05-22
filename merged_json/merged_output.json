@@ -1,0 +1,5157 @@
+[
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "09/09/2025",
+      "batch_no": "03/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 359,
+        "fat_percentage": 3.9,
+        "snf_percentage": 8.03,
+        "acidity": 0.144,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 41,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.55,
+        "snf_percentage": 10.46,
+        "acidity": 0.171,
+        "ph": 6.52,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 341,
+      "fat_percentage": 0.15,
+      "snf_percentage": 6.85,
+      "acidity": 0.108,
+      "ph": 5.74,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.69,
+      "total_rework_kg": 0.69
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 45,
+        "total_kgs": 9
+      },
+      "sku_1000g": {
+        "nos": 69,
+        "total_kgs": 69
+      },
+      "total_packed_weight_kg": 78,
+      "rework_kg": 0.98,
+      "pkg_waste_kg": 0.52,
+      "expiry_date": "23/09/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 79.5,
+      "yield_percentage": 19.12,
+      "fat_percentage": 8.6,
+      "moisture_percentage": 51.6,
+      "dry_matter_percentage": 48,
+      "dry_matter_fat_percentage": 45,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Shalim",
+        "Rafi"
+      ],
+      "leader": "RAHUL RAJU"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "11/09/2025",
+      "batch_no": "04/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 349,
+        "fat_percentage": 3.9,
+        "snf_percentage": 8.03,
+        "acidity": 0.144,
+        "ph": 6.52,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 41,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.171,
+        "ph": 6.58,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 335,
+      "fat_percentage": 0.1,
+      "snf_percentage": 7.1,
+      "acidity": 0.117,
+      "ph": 5.68,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.98,
+      "total_rework_kg": 0.98
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 4,
+        "total_kgs": 0.8
+      },
+      "sku_1000g": {
+        "nos": 77,
+        "total_kgs": 77
+      },
+      "total_packed_weight_kg": 77.8,
+      "rework_kg": 0.32,
+      "pkg_waste_kg": 0.51,
+      "expiry_date": "25/09/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 79.63,
+      "yield_percentage": 19.31,
+      "fat_percentage": 8.6,
+      "moisture_percentage": 55.3,
+      "dry_matter_percentage": 55,
+      "dry_matter_fat_percentage": 38,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Shalim",
+        "Rafi",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "12/09/2025",
+      "batch_no": "05/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 350,
+        "fat_percentage": 4.0,
+        "snf_percentage": 8.05,
+        "acidity": 0.135,
+        "ph": 6.52,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 50,
+        "fat_percentage": 0,
+        "snf_percentage": 8.375
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.15,
+        "acidity": 0.171,
+        "ph": 6.54,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 350,
+      "fat_percentage": 0.1,
+      "snf_percentage": 7.3,
+      "acidity": 0.117,
+      "ph": 5.65,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.32,
+      "total_rework_kg": 0.32
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 351,
+        "total_kgs": 70.2
+      },
+      "sku_1000g": {
+        "nos": 2,
+        "total_kgs": 2
+      },
+      "total_packed_weight_kg": 72.2,
+      "rework_kg": 5.819,
+      "pkg_waste_kg": 4.055,
+      "expiry_date": "27/09/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 82.074,
+      "yield_percentage": 19.84,
+      "fat_percentage": 8.6,
+      "moisture_percentage": 58.3,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 40,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Shalim"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "13/09/2025",
+      "batch_no": "06/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 341,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.19,
+        "acidity": 0.135,
+        "ph": 6.55,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 11,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 59,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 411,
+        "fat_percentage": 3.3,
+        "snf_percentage": 10.4,
+        "acidity": 0.153,
+        "ph": 6.57,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.15,
+      "snf_percentage": 6.85,
+      "acidity": 0.117,
+      "ph": 5.65,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 5.819,
+      "total_rework_kg": 5.819
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 86,
+        "total_kgs": 86
+      },
+      "total_packed_weight_kg": 86,
+      "rework_kg": 0.86,
+      "pkg_waste_kg": 0.585,
+      "expiry_date": "28/09/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 87.445,
+      "yield_percentage": 19.86,
+      "fat_percentage": 8.5,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 38,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Shalim"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "14/09/2025",
+      "batch_no": "07/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 359,
+        "fat_percentage": 3.9,
+        "snf_percentage": 8.03,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 41,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 9.93,
+        "acidity": 0.162,
+        "ph": 6.35,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 349,
+      "fat_percentage": 0.2,
+      "snf_percentage": 7,
+      "acidity": 0.135,
+      "ph": 5.59,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.86,
+      "total_rework_kg": 0.86
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 301,
+        "total_kgs": 60.2
+      },
+      "sku_1000g": {
+        "nos": 12,
+        "total_kgs": 12
+      },
+      "total_packed_weight_kg": 72.2,
+      "rework_kg": 6.9,
+      "pkg_waste_kg": 1.825,
+      "expiry_date": "29/09/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 80.925,
+      "yield_percentage": 19.43,
+      "fat_percentage": 8.3,
+      "moisture_percentage": 55.3,
+      "dry_matter_percentage": 45,
+      "dry_matter_fat_percentage": 37,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 59
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Shalim"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "15/09/2025",
+      "batch_no": "08/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 341,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.44,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 10,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 59,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.64,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 410,
+        "fat_percentage": 3.6,
+        "snf_percentage": 10.47,
+        "acidity": 0.135,
+        "ph": 6.34,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 344,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.3,
+      "acidity": 0.126,
+      "ph": 5.57,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 6.9,
+      "total_rework_kg": 6.9
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 375,
+        "total_kgs": 75
+      },
+      "total_packed_weight_kg": 75,
+      "rework_kg": 5.305,
+      "pkg_waste_kg": 4.174,
+      "expiry_date": "30/09/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 84.679,
+      "yield_percentage": 18.97,
+      "fat_percentage": 8.6,
+      "moisture_percentage": 57.3,
+      "dry_matter_percentage": 43,
+      "dry_matter_fat_percentage": 38,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 59
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Rafi",
+        "Shalim",
+        "Athul",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "16/09/2025",
+      "batch_no": "09/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 350,
+        "fat_percentage": 4.0,
+        "snf_percentage": 8.175,
+        "acidity": 0.135,
+        "ph": 6.58,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 11.5,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 50,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 411.5,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.162,
+        "ph": 6.34,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 342,
+      "fat_percentage": 0.2,
+      "snf_percentage": 6.6,
+      "acidity": 0.108,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 5.505,
+      "total_rework_kg": 5.505
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 275,
+        "total_kgs": 55
+      },
+      "sku_1000g": {
+        "nos": 27,
+        "total_kgs": 27
+      },
+      "total_packed_weight_kg": 82,
+      "rework_kg": 2.38,
+      "pkg_waste_kg": 3.77,
+      "expiry_date": "01/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 88.15,
+      "yield_percentage": 20.0,
+      "fat_percentage": 8.6,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 37,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Shalim",
+        "Rafi",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "18/09/2025",
+      "batch_no": "10/09 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 3.95,
+        "snf_percentage": 8.04,
+        "acidity": 0.144,
+        "ph": 6.53,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.05,
+        "snf_percentage": 8.51,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.6,
+        "snf_percentage": 10.47,
+        "acidity": 0.162,
+        "ph": 6.32,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 345,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.3,
+      "acidity": 0.126,
+      "ph": 5.56,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 2.38,
+      "total_rework_kg": 2.38
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 60,
+        "total_kgs": 12
+      },
+      "sku_1000g": {
+        "nos": 68,
+        "total_kgs": 68
+      },
+      "total_packed_weight_kg": 80,
+      "rework_kg": 0.98,
+      "pkg_waste_kg": 0.61,
+      "expiry_date": "03/10/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 81.59,
+      "yield_percentage": 19.22,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 56.3,
+      "dry_matter_percentage": 44,
+      "dry_matter_fat_percentage": 38,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "20/09/2025",
+      "batch_no": "MF 11/09"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 359,
+        "fat_percentage": 3.9,
+        "snf_percentage": 8.03,
+        "acidity": 0.144,
+        "ph": 6.52,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 41,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.162,
+        "ph": 6.56,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 346,
+      "fat_percentage": 0.1,
+      "snf_percentage": 5.9,
+      "acidity": 0.126,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "unsold_rework_used": {
+        "date_of_mnfr": "09/09/2025",
+        "batch_no": "03/09",
+        "qty_kg": 0.4
+      },
+      "cuttings_kg": 0.98,
+      "total_rework_kg": 1.38
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 81,
+        "total_kgs": 81
+      },
+      "total_packed_weight_kg": 81,
+      "rework_kg": 0.31,
+      "pkg_waste_kg": 0.49,
+      "expiry_date": "05/10/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 81.8,
+      "yield_percentage": 19.51,
+      "fat_percentage": 9.4,
+      "moisture_percentage": 58.6,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 40,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Shalim",
+        "Emanuel",
+        "Rafi"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "21/09/2025",
+      "batch_no": "MF 12/09"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 269,
+        "fat_percentage": 3.9,
+        "snf_percentage": 8.03,
+        "acidity": 0.144,
+        "ph": 6.52,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 9,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 31,
+        "fat_percentage": 0.2,
+        "snf_percentage": 8.54,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 309,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.153,
+        "ph": 6.59,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 256,
+      "fat_percentage": 0.1,
+      "snf_percentage": 5.4,
+      "acidity": 0.117,
+      "ph": 5.56,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.31,
+      "total_rework_kg": 0.31
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 1.7,
+      "solution_ltrs": 25.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 59,
+        "total_kgs": 59
+      },
+      "total_packed_weight_kg": 59,
+      "rework_kg": 0.66,
+      "pkg_waste_kg": 0.418,
+      "expiry_date": "06/10/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 60.078,
+      "yield_percentage": 19.34,
+      "fat_percentage": 9.1,
+      "moisture_percentage": 56.3,
+      "dry_matter_percentage": 44,
+      "dry_matter_fat_percentage": 39,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Rafi",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "23/09/2025",
+      "batch_no": "DF 13/09"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 256,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.195,
+        "acidity": 0.135,
+        "ph": 6.59,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 8.5,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 44,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.645,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_kg": 0,
+        "fat_percentage": 68,
+        "temp_celsius": 6
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 308.5,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.153,
+        "ph": 6.56,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 259,
+      "fat_percentage": 0.2,
+      "snf_percentage": 6.2,
+      "acidity": 0.117,
+      "ph": 5.64,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.66,
+      "total_rework_kg": 0.66
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 1.7,
+      "solution_ltrs": 25.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 20,
+        "total_kgs": 4
+      },
+      "sku_1000g": {
+        "nos": 57,
+        "total_kgs": 57
+      },
+      "total_packed_weight_kg": 61,
+      "rework_kg": 0.682,
+      "pkg_waste_kg": 0.383,
+      "expiry_date": "07/10/25"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 62.065,
+      "yield_percentage": 19.9,
+      "fat_percentage": 9.2,
+      "moisture_percentage": 56.6,
+      "dry_matter_percentage": null,
+      "dry_matter_fat_percentage": null,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Emanuel",
+        "Rafi"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "batch_metadata": {
+      "date": "09/09/2025",
+      "batch_no": "03/09 (MF)"
+    },
+    "inputs": {
+      "total_milk_ltrs": 412,
+      "fat_pct": 3.55,
+      "snf_pct": 10.46,
+      "ph": 6.52,
+      "smp_kg": 12
+    },
+    "outcomes": {
+      "production_qty_kg": 79.5,
+      "yield_pct": 19.12,
+      "final_fat_pct": 8.6,
+      "moisture_pct": 51.6
+    }
+  },
+  {
+    "batch_metadata": {
+      "date": "11/09/2025",
+      "batch_no": "04/09 (MF)"
+    },
+    "inputs": {
+      "total_milk_ltrs": 412,
+      "fat_pct": 3.4,
+      "snf_pct": 10.43,
+      "ph": 6.58,
+      "smp_kg": 12
+    },
+    "outcomes": {
+      "production_qty_kg": 78.63,
+      "yield_pct": 19.31,
+      "final_fat_pct": 8.6,
+      "moisture_pct": 55.3
+    }
+  },
+  {
+    "batch_metadata": {
+      "date": "29/09/2025",
+      "batch_no": "MF 16/09"
+    },
+    "inputs": {
+      "total_milk_ltrs": 308.5,
+      "fat_pct": 3.4,
+      "snf_pct": 9.93,
+      "ph": 6.51,
+      "smp_kg": 8.5
+    },
+    "outcomes": {
+      "production_qty_kg": 59.359,
+      "yield_pct": 18.92,
+      "final_fat_pct": 9.8,
+      "moisture_pct": 55
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "30/09/2025",
+      "batch_no": "MF 17/09"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 256,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.195,
+        "acidity": 0.144,
+        "ph": 6.61,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 8.5,
+        "snf_percentage": 86,
+        "temp_celsius": 5
+      },
+      "skim_milk": {
+        "quantity_ltrs": 44,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.77,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 308.5,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.171,
+        "ph": 6.46,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 261,
+      "fat_percentage": 0.3,
+      "snf_percentage": 6.5,
+      "acidity": 0.126,
+      "ph": 5.68,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.5,
+      "total_rework_kg": 0.5
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.7,
+      "solution_ltrs": 25.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 63,
+        "total_kgs": 63
+      },
+      "total_packed_weight_kg": 63,
+      "rework_kg": 0.6,
+      "pkg_waste_kg": 0.706,
+      "expiry_date": "14/09/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 64.306,
+      "yield_percentage": 20.68,
+      "fat_percentage": 9,
+      "moisture_percentage": 56.6,
+      "dry_matter_percentage": 43,
+      "dry_matter_fat_percentage": 35,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Rafi",
+        "Shalim"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "02/10/2025",
+      "batch_no": "01/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 359,
+        "fat_percentage": 3.9,
+        "snf_percentage": 8.03,
+        "acidity": 0.126,
+        "ph": 6.55,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 41,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.3,
+        "snf_percentage": 10.78,
+        "acidity": 0.133,
+        "ph": 6.35,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 340,
+      "fat_percentage": 0.2,
+      "snf_percentage": 6.8,
+      "acidity": 0.135,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.6,
+      "total_rework_kg": 0.6
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 30,
+        "total_kgs": 6
+      },
+      "sku_1000g": {
+        "nos": 74,
+        "total_kgs": 74
+      },
+      "total_packed_weight_kg": 80,
+      "rework_kg": 0.3,
+      "pkg_waste_kg": 0.686,
+      "expiry_date": "16/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 80.986,
+      "yield_percentage": 19.51,
+      "fat_percentage": 9,
+      "moisture_percentage": 56,
+      "dry_matter_percentage": 44,
+      "dry_matter_fat_percentage": 37,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Rafi",
+        "Shalim"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "04/10/2025",
+      "batch_no": "02/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 341,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.32,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 11,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 59,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 411,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.162,
+        "ph": 6.4,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 345,
+      "fat_percentage": 0.4,
+      "snf_percentage": 7,
+      "acidity": 0.144,
+      "ph": 5.53,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.3,
+      "total_rework_kg": 0.3
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 43,
+        "total_kgs": 8.6
+      },
+      "sku_1000g": {
+        "nos": 72,
+        "total_kgs": 72
+      },
+      "total_packed_weight_kg": 80.6,
+      "rework_kg": 0.421,
+      "pkg_waste_kg": 0.279,
+      "expiry_date": "18/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 81.3,
+      "yield_percentage": 19.7,
+      "fat_percentage": 9,
+      "moisture_percentage": 63,
+      "dry_matter_percentage": 37,
+      "dry_matter_fat_percentage": 42,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Rafi",
+        "Shalim",
+        "Fahad",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "06/10/2025",
+      "batch_no": "03/10 (CMF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 180,
+        "fat_percentage": 4.0,
+        "snf_percentage": 8.175,
+        "acidity": 0.135,
+        "ph": 6.55,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 6,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 20,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 206,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.171,
+        "ph": 6.39,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 160,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.3,
+      "acidity": 0.144,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.421,
+      "total_rework_kg": 0.421
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 1.2,
+      "solution_ltrs": 18,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "total_packed_weight_kg": 40.2,
+      "rework_kg": 0.3,
+      "pkg_waste_kg": 0.554,
+      "expiry_date": "20/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 41.054,
+      "yield_percentage": 19.72,
+      "fat_percentage": 8.5,
+      "moisture_percentage": 58.3,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 41,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "08/10/2025",
+      "batch_no": "04/10 (CMF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 343,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.34,
+        "acidity": 0.135,
+        "ph": 6.55,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 11,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 57,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 411,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.162,
+        "ph": 6.4,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 350,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.7,
+      "acidity": 0.126,
+      "ph": 5.55,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.3,
+      "total_rework_kg": 0.3
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 82,
+        "total_kgs": 82
+      },
+      "total_packed_weight_kg": 82,
+      "rework_kg": 0.8,
+      "pkg_waste_kg": 0.278,
+      "expiry_date": "22/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 83.078,
+      "yield_percentage": 20.14,
+      "fat_percentage": 8.5,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 41,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Fahad",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "09/10/2025",
+      "batch_no": "05/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 369,
+        "fat_percentage": 3.9,
+        "snf_percentage": 8.03,
+        "acidity": 0.126,
+        "ph": 6.54,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 31,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.162,
+        "ph": 6.48,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 358,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.5,
+      "acidity": 0.135,
+      "ph": 5.54,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.8,
+      "total_rework_kg": 0.8
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.48,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 352,
+        "total_kgs": 70.4
+      },
+      "total_packed_weight_kg": 70.4,
+      "rework_kg": 4,
+      "pkg_waste_kg": 3.071,
+      "expiry_date": "24/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 77.471,
+      "yield_percentage": 18.6,
+      "fat_percentage": 9,
+      "moisture_percentage": 57.6,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 43,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 58
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "10/10/2025",
+      "batch_no": "06/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.04,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.36,
+        "acidity": 0.162,
+        "ph": 6.45,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.2,
+      "snf_percentage": 6.5,
+      "acidity": 0.135,
+      "ph": 5.56,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 4,
+      "total_rework_kg": 4
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 140,
+        "total_kgs": 28
+      },
+      "sku_1000g": {
+        "nos": 44,
+        "total_kgs": 44
+      },
+      "total_packed_weight_kg": 72,
+      "rework_kg": 5.176,
+      "pkg_waste_kg": 2.131,
+      "expiry_date": "25/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 77.176,
+      "yield_percentage": 18.73,
+      "fat_percentage": 9,
+      "moisture_percentage": 59.3,
+      "dry_matter_percentage": 40.7,
+      "dry_matter_fat_percentage": 42.1,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "11/10/2025",
+      "batch_no": "07/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.05,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.45,
+        "acidity": 0.162,
+        "ph": 6.42,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.5,
+      "acidity": 0.126,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 5.176,
+      "total_rework_kg": 5.176
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 35,
+        "total_kgs": 7
+      },
+      "sku_1000g": {
+        "nos": 65,
+        "total_kgs": 65
+      },
+      "total_packed_weight_kg": 72,
+      "rework_kg": 7.68,
+      "pkg_waste_kg": 0.583,
+      "expiry_date": "26/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 79.68,
+      "yield_percentage": 19.34,
+      "fat_percentage": 9,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 41.2,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "11/10/2025",
+      "batch_no": "07/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.05,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.45,
+        "acidity": 0.162,
+        "ph": 6.42,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.5,
+      "acidity": 0.126,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 5.176,
+      "total_rework_kg": 5.176
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 35,
+        "total_kgs": 7
+      },
+      "sku_1000g": {
+        "nos": 65,
+        "total_kgs": 65
+      },
+      "total_packed_weight_kg": 72,
+      "rework_kg": 7.68,
+      "pkg_waste_kg": 0.583,
+      "expiry_date": "26/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 79.68,
+      "yield_percentage": 19.34,
+      "fat_percentage": 9,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 41.2,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "12/10/2025",
+      "batch_no": "08/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.05,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.162,
+        "ph": 6.45,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.4,
+      "acidity": 0.117,
+      "ph": 5.59,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 7.68,
+      "total_rework_kg": 7.68
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 110,
+        "total_kgs": 22
+      },
+      "sku_1000g": {
+        "nos": 63,
+        "total_kgs": 63
+      },
+      "total_packed_weight_kg": 85,
+      "rework_kg": 8.114,
+      "pkg_waste_kg": 0.285,
+      "expiry_date": "27/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 85.4,
+      "yield_percentage": 20.73,
+      "fat_percentage": 8.8,
+      "moisture_percentage": 57.6,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 38,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "13/10/2025",
+      "batch_no": "09/10 MF"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 347,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.215,
+        "acidity": 0.135,
+        "ph": 6.38,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 11.5,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 53,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 411.5,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.153,
+        "ph": 6.51,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 335,
+      "fat_percentage": 0.3,
+      "snf_percentage": 0.117,
+      "acidity": 5.58,
+      "ph": 6,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 3.7,
+      "total_rework_kg": 3.7
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 133,
+        "total_kgs": 26.6
+      },
+      "sku_1000g": {
+        "nos": 60,
+        "total_kgs": 60
+      },
+      "total_packed_weight_kg": 86.6,
+      "rework_kg": 2.8,
+      "pkg_waste_kg": 1.274,
+      "expiry_date": "28/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 90.674,
+      "yield_percentage": 21.13,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9,
+      "additional_notes": "weigh balance complaint"
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "14/10/2025",
+      "batch_no": "10/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 335,
+        "fat_percentage": 4.4,
+        "snf_percentage": 8.255,
+        "acidity": 0.135,
+        "ph": 6.61,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 75,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 422,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.166,
+        "ph": 6.37,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.2,
+      "ph": 5.34,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 5.336,
+      "total_rework_kg": 5.336
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.8,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 238,
+        "total_kgs": 47.6
+      },
+      "sku_1000g": {
+        "nos": 33,
+        "total_kgs": 33
+      },
+      "total_packed_weight_kg": 80.6,
+      "rework_kg": 7,
+      "pkg_waste_kg": 2.584,
+      "expiry_date": "29/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 90.184,
+      "yield_percentage": 20.1,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9,
+      "additional_notes": "weigh balance complaint"
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Rafi",
+        "Athul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "15/10/2025",
+      "batch_no": "11/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.05,
+        "acidity": 0.135,
+        "ph": 6.55,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.35,
+        "acidity": 0.162,
+        "ph": 6.38,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.4,
+      "acidity": 0.126,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 7,
+      "total_rework_kg": 7
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 140,
+        "total_kgs": 28
+      },
+      "sku_1000g": {
+        "nos": 48,
+        "total_kgs": 48
+      },
+      "total_packed_weight_kg": 76,
+      "rework_kg": 7.425,
+      "pkg_waste_kg": 0.283,
+      "expiry_date": "30/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 83.425,
+      "yield_percentage": 20.25,
+      "fat_percentage": 9,
+      "moisture_percentage": 58,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 43,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9,
+      "additional_notes": "weigh balance complaint"
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "16/10/2025",
+      "batch_no": "12/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.1,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.51,
+        "acidity": 0.162,
+        "ph": 6.45,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.4,
+      "acidity": 0.126,
+      "ph": 5.59,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 7.425,
+      "total_rework_kg": 7.425
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 140,
+        "total_kgs": 28
+      },
+      "sku_1000g": {
+        "nos": 46,
+        "total_kgs": 46
+      },
+      "total_packed_weight_kg": 74,
+      "rework_kg": 7.641,
+      "pkg_waste_kg": 0.311,
+      "expiry_date": "31/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 81.641,
+      "yield_percentage": 19.82,
+      "fat_percentage": 9,
+      "moisture_percentage": 57,
+      "dry_matter_percentage": 43,
+      "dry_matter_fat_percentage": 42,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9,
+      "additional_notes": "weigh balance complaint"
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "20/10/2025",
+      "batch_no": "14/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 263,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.195,
+        "acidity": 0.144,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 9,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 37,
+        "fat_percentage": 0.5,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_ltrs": 0,
+        "fat_percentage": 68
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 309,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.144,
+        "ph": 6.34,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 254,
+      "fat_percentage": 0.1,
+      "snf_percentage": 9.5,
+      "acidity": 0.117,
+      "ph": 5.68,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "unsold_rework_used": {
+        "date_of_mnfr": "14/10/2025",
+        "batch_no": "MF 10/10",
+        "production_cost_per_kg": 267,
+        "qty_kg": 3,
+        "cost": 801
+      },
+      "cuttings_kg": 1.96,
+      "total_rework_kg": 4.96
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.8,
+      "solution_ltrs": 25,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 48,
+        "total_kgs": 9.6
+      },
+      "sku_1000g": {
+        "nos": 61,
+        "total_kgs": 61
+      },
+      "total_packed_weight_kg": 70.6,
+      "rework_kg": 1.08,
+      "pkg_waste_kg": 0.398,
+      "expiry_date": "04/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 72.078,
+      "yield_percentage": 21.72,
+      "fat_percentage": 9,
+      "moisture_percentage": 56.6,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 37,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Rahul",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "23/10/2025",
+      "batch_no": "15/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 360,
+        "fat_percentage": 4.0,
+        "snf_percentage": 8.175,
+        "acidity": 0.135,
+        "ph": 6.62,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 40,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity_ltrs": 0,
+        "fat_percentage": 68
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 2.8,
+        "snf_percentage": 10.8,
+        "acidity": 0.135,
+        "ph": 6.5,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 335,
+      "fat_percentage": 0.6,
+      "snf_percentage": 8.4,
+      "acidity": 0.108,
+      "ph": 5.68,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "unsold_rework_used": {
+        "date_of_mnfr": "14/10/2025",
+        "batch_no": "MF 10/10",
+        "qty_kg": 3
+      },
+      "cuttings_kg": 1.08,
+      "total_rework_kg": 4.08
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 90,
+        "total_kgs": 90
+      },
+      "total_packed_weight_kg": 90,
+      "rework_kg": 2,
+      "pkg_waste_kg": 0.461,
+      "expiry_date": "07/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 92.461,
+      "yield_percentage": 21.45,
+      "fat_percentage": 7.5,
+      "moisture_percentage": 59.6,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 33,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Rafi",
+        "Benin",
+        "Jishmon",
+        "Ruful"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "28/10/2025",
+      "batch_no": "17/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 180,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.02,
+        "acidity": 0.135,
+        "ph": 6.59,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 6,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 30,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 216,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.45,
+        "acidity": 0.144,
+        "ph": 6.62,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 184,
+      "fat_percentage": 0.3,
+      "snf_percentage": 5.3,
+      "acidity": 0.117,
+      "ph": 5.48,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 2.501,
+      "total_rework_kg": 2.501
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.48,
+      "quantity_kg": 1.4,
+      "solution_ltrs": 16.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 45,
+        "total_kgs": 45
+      },
+      "total_packed_weight_kg": 45,
+      "rework_kg": 3.405,
+      "pkg_waste_kg": 0.226,
+      "expiry_date": "12/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 48.631,
+      "yield_percentage": 21.35,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 35,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Emanul",
+        "Ruful"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "30/10/2025",
+      "batch_no": "18/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.05,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.45,
+        "acidity": 0.162,
+        "ph": 6.42,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.5,
+      "acidity": 0.126,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 5.176,
+      "total_rework_kg": 5.176
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 35,
+        "total_kgs": 7
+      },
+      "sku_1000g": {
+        "nos": 65,
+        "total_kgs": 65
+      },
+      "total_packed_weight_kg": 72,
+      "rework_kg": 7.68,
+      "pkg_waste_kg": 0.583,
+      "expiry_date": "14/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 79.68,
+      "yield_percentage": 19.34,
+      "fat_percentage": 9,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 41.2,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "31/10/2025",
+      "batch_no": "19/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 354,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.04,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 46,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.36,
+        "acidity": 0.162,
+        "ph": 6.45,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.2,
+      "snf_percentage": 6.5,
+      "acidity": 0.135,
+      "ph": 5.56,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 4,
+      "total_rework_kg": 4
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.7,
+      "solution_ltrs": 32,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 140,
+        "total_kgs": 28
+      },
+      "sku_1000g": {
+        "nos": 44,
+        "total_kgs": 44
+      },
+      "total_packed_weight_kg": 72,
+      "rework_kg": 5.176,
+      "pkg_waste_kg": 2.131,
+      "expiry_date": "15/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 77.176,
+      "yield_percentage": 18.73,
+      "fat_percentage": 9,
+      "moisture_percentage": 59.3,
+      "dry_matter_percentage": 40.7,
+      "dry_matter_fat_percentage": 42.1,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Athul",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "06/10/2025",
+      "batch_no": "03/10 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 180,
+        "fat_percentage": 4.0,
+        "snf_percentage": 8.175,
+        "acidity": 0.135,
+        "ph": 6.55,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 6,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 20,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 206,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.171,
+        "ph": 6.39,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 160,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.3,
+      "acidity": 0.144,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.421,
+      "total_rework_kg": 0.421
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.49,
+      "quantity_kg": 1.2,
+      "solution_ltrs": 18,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 51,
+        "total_kgs": 10.2
+      },
+      "sku_1000g": {
+        "nos": 30,
+        "total_kgs": 30
+      },
+      "total_packed_weight_kg": 40.2,
+      "rework_kg": 0.3,
+      "pkg_waste_kg": 0.554,
+      "expiry_date": "20/10/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 41.054,
+      "yield_percentage": 19.72,
+      "fat_percentage": 8.5,
+      "moisture_percentage": 58.3,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 41,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Fahad",
+        "Rafi",
+        "Shalim",
+        "Emanuel"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "02/11/2025",
+      "batch_no": "01/11 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 351,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.07,
+        "acidity": 0.135,
+        "ph": 6.32,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 49,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.144,
+        "ph": 6.58,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 356,
+      "fat_percentage": 0.6,
+      "snf_percentage": 6.2,
+      "acidity": 0.126,
+      "ph": 5.56,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 2.919,
+      "total_rework_kg": 2.919
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.8,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 34,
+        "total_kgs": 6.8
+      },
+      "sku_1000g": {
+        "nos": 77,
+        "total_kgs": 77
+      },
+      "total_packed_weight_kg": 83.8,
+      "rework_kg": 1.82,
+      "pkg_waste_kg": 0.332,
+      "expiry_date": "17/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 85.952,
+      "yield_percentage": 20.15,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 60,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 36,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Athul",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "04/11/2025",
+      "batch_no": "02/11 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 240,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.465,
+        "acidity": 0.135,
+        "ph": 6.54,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 7,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 40,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 287,
+        "fat_percentage": 3.6,
+        "snf_percentage": 10.47,
+        "acidity": 0.135,
+        "ph": 6.51,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 230,
+      "fat_percentage": 0.1,
+      "snf_percentage": 6.9,
+      "acidity": 0.126,
+      "ph": 5.46,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 1.82,
+      "total_rework_kg": 1.82
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.6,
+      "solution_ltrs": 23,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 57,
+        "total_kgs": 57
+      },
+      "total_packed_weight_kg": 57,
+      "rework_kg": 1.48,
+      "pkg_waste_kg": 0.445,
+      "expiry_date": "20/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 58.925,
+      "yield_percentage": 19.89,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 60,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 42,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Jishmon",
+        "Benin"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "07/11/2025",
+      "batch_no": "04/11 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 351,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.07,
+        "acidity": 0.135,
+        "ph": 6.54,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 49,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.144,
+        "ph": 6.51,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.2,
+      "snf_percentage": 6.2,
+      "acidity": 0.126,
+      "ph": 5.56,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 1.48,
+      "total_rework_kg": 1.48
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.8,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 113,
+        "total_kgs": 22.6
+      },
+      "sku_1000g": {
+        "nos": 61,
+        "total_kgs": 61
+      },
+      "total_packed_weight_kg": 83.6,
+      "rework_kg": 1.254,
+      "pkg_waste_kg": 0.536,
+      "expiry_date": "22/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 84.854,
+      "yield_percentage": 20.24,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 59,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 36.5,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Jishmon",
+        "Athul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "08/11/2025",
+      "batch_no": "05/11 (MF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 351,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.07,
+        "acidity": 0.135,
+        "ph": 6.54,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 49,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.144,
+        "ph": 6.51,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.2,
+      "snf_percentage": 6.2,
+      "acidity": 0.126,
+      "ph": 5.56,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 1.254,
+      "total_rework_kg": 1.254
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.8,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 140,
+        "total_kgs": 28
+      },
+      "sku_1000g": {
+        "nos": 54,
+        "total_kgs": 54
+      },
+      "total_packed_weight_kg": 82,
+      "rework_kg": 1.025,
+      "pkg_waste_kg": 1.341,
+      "expiry_date": "23/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 84.366,
+      "yield_percentage": 20.15,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 60,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 36,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 30,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Jishmon",
+        "Athul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "12/11/2025",
+      "batch_no": "MF 06/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 175,
+        "fat_percentage": 4.0,
+        "snf_percentage": 8.3,
+        "acidity": 0.135,
+        "ph": 6.54,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 6,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 25,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.39,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 206,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.8,
+        "acidity": 0.153,
+        "ph": 6.71,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 176,
+      "fat_percentage": 0.4,
+      "snf_percentage": 6.0,
+      "acidity": 0.126,
+      "ph": 5.81,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.91,
+      "total_rework_kg": 0.91
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.2,
+      "solution_ltrs": 17.6,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 57,
+        "total_kgs": 11.4
+      },
+      "sku_1000g": {
+        "nos": 32,
+        "total_kgs": 32
+      },
+      "total_packed_weight_kg": 43.4,
+      "rework_kg": 1.273,
+      "pkg_waste_kg": 0.283,
+      "expiry_date": "27/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 44.956,
+      "yield_percentage": 21.38,
+      "fat_percentage": 8.5,
+      "moisture_percentage": 60,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 8.5,
+      "milk_heating_temp_celsius": 95,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.0
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Benin",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "18/11/2025",
+      "batch_no": "MF 09/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 333,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.465,
+        "acidity": 0.144,
+        "ph": 6.8,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 67,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.6,
+        "snf_percentage": 10.47,
+        "acidity": 0.144,
+        "ph": 6.69,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.3,
+      "snf_percentage": 5.8,
+      "acidity": 0.126,
+      "ph": 5.67,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 1.11,
+      "total_rework_kg": 1.11
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 81,
+        "total_kgs": 81
+      },
+      "total_packed_weight_kg": 81,
+      "rework_kg": 2.41,
+      "pkg_waste_kg": 0.554,
+      "expiry_date": "03/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 83.964,
+      "yield_percentage": 20.11,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 58.6,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 37,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Rafi",
+        "Emanuel",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "20/11/2025",
+      "batch_no": "MF 10/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 341,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.07,
+        "acidity": 0.144,
+        "ph": 6.69,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13.5,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 59,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.39,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413.5,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.144,
+        "ph": 6.69,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 341,
+      "fat_percentage": 0.5,
+      "snf_percentage": 5.2,
+      "acidity": 0.117,
+      "ph": 5.58,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 2.41,
+      "total_rework_kg": 2.41
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 56,
+        "total_kgs": 11.2
+      },
+      "sku_1000g": {
+        "nos": 71,
+        "total_kgs": 71
+      },
+      "total_packed_weight_kg": 82.2,
+      "rework_kg": 2.78,
+      "pkg_waste_kg": 0.831,
+      "expiry_date": "05/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 85.811,
+      "yield_percentage": 20.16,
+      "fat_percentage": 9,
+      "moisture_percentage": 57.3,
+      "dry_matter_percentage": 43,
+      "dry_matter_fat_percentage": 34,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Rafi",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "23/11/2025",
+      "batch_no": "MF 11/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 333,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.08,
+        "acidity": 0.144,
+        "ph": 6.69,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 67,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.39,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.51,
+        "acidity": 0.144,
+        "ph": 6.69,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.3,
+      "snf_percentage": 6.1,
+      "acidity": 0.126,
+      "ph": 5.61,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 2.78,
+      "total_rework_kg": 2.78
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 82,
+        "total_kgs": 82
+      },
+      "total_packed_weight_kg": 82,
+      "rework_kg": 2.213,
+      "pkg_waste_kg": 0.542,
+      "expiry_date": "08/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 84.213,
+      "yield_percentage": 20.44,
+      "fat_percentage": 9,
+      "moisture_percentage": 60.3,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 38,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Rafi",
+        "Emanuel",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "25/11/2025",
+      "batch_no": "MF 12/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 333,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.04,
+        "acidity": 0.144,
+        "ph": 6.62,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 67,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.35,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.51,
+        "acidity": 0.144,
+        "ph": 6.58,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.3,
+      "snf_percentage": 6.1,
+      "acidity": 0.126,
+      "ph": 5.61,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 2.213,
+      "total_rework_kg": 2.213
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 82,
+        "total_kgs": 82
+      },
+      "total_packed_weight_kg": 82,
+      "rework_kg": 2.213,
+      "pkg_waste_kg": 0.542,
+      "expiry_date": "10/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 84.213,
+      "yield_percentage": 20.44,
+      "fat_percentage": 9,
+      "moisture_percentage": 60.3,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 38,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Rafi",
+        "Emanuel",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "27/11/2025",
+      "batch_no": "MF 14/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 341,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.195,
+        "acidity": 0.135,
+        "ph": 6.81,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 59,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.805,
+        "acidity": 0.162,
+        "ph": 6.63,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 341,
+      "fat_percentage": 0.4,
+      "snf_percentage": 8.8,
+      "acidity": 0.126,
+      "ph": 5.53,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 3.5,
+      "total_rework_kg": 3.5
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "soln_ltrs": 32.2,
+      "concn_percentage": 8,
+      "temp_celsius": 80,
+      "coagln_time_min": 7,
+      "holdng_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 240,
+        "total_kgs": 48
+      },
+      "sku_1000g": {
+        "nos": 32,
+        "total_kgs": 32
+      },
+      "total_packed_weight_kg": 80,
+      "rework_kg": 5.226,
+      "pkg_waste_kg": 1.334,
+      "expiry_date": "12/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 86.56,
+      "yield_percentage": 20.11,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 53.3,
+      "dry_matter_percentage": 47,
+      "dry_matter_fat_percentage": 31,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Emanuel",
+        "Benin"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "29/11/2025",
+      "batch_no": "MF 15/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 343,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.215,
+        "acidity": 0.135,
+        "ph": 6.69,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 57,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.153,
+        "ph": 6.69,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 352,
+      "fat_percentage": 0.3,
+      "snf_percentage": 7.9,
+      "acidity": 0.126,
+      "ph": 5.51,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 5.7,
+      "total_rework_kg": 5.7
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "soln_ltrs": 32.2,
+      "concn_percentage": 8,
+      "temp_celsius": 80,
+      "coagln_time_min": 7,
+      "holdng_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 106,
+        "total_kgs": 21.2
+      },
+      "sku_1000g": {
+        "nos": 62,
+        "total_kgs": 62
+      },
+      "total_packed_weight_kg": 83.2,
+      "rework_kg": 2.1,
+      "pkg_waste_kg": 1.267,
+      "expiry_date": "14/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 86.567,
+      "yield_percentage": 19.58,
+      "fat_percentage": 9,
+      "moisture_percentage": 58.6,
+      "dry_matter_percentage": 41,
+      "dry_matter_fat_percentage": 37,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Benin",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "30/11/2025",
+      "batch_no": "MF 16/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 326,
+        "fat_percentage": 4.3,
+        "snf_percentage": 8.235,
+        "acidity": 0.135,
+        "ph": 6.89,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 74,
+        "fat_percentage": 0.2,
+        "snf_percentage": 9.04,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.3,
+        "snf_percentage": 10.66,
+        "acidity": 0.171,
+        "ph": 6.66,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 345,
+      "fat_percentage": 0.5,
+      "snf_percentage": 7.1,
+      "acidity": 0.126,
+      "ph": 5.8,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 4.3,
+      "total_rework_kg": 4.3
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "soln_ltrs": 32.2,
+      "concn_percentage": 8,
+      "temp_celsius": 80,
+      "coagln_time_min": 7,
+      "holdng_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 151,
+        "total_kgs": 30.2
+      },
+      "sku_1000g": {
+        "nos": 55,
+        "total_kgs": 55
+      },
+      "total_packed_weight_kg": 85.2,
+      "rework_kg": 1.3,
+      "pkg_waste_kg": 0.573,
+      "expiry_date": "15/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 87.073,
+      "yield_percentage": 20.04,
+      "fat_percentage": 9,
+      "moisture_percentage": 52.3,
+      "dry_matter_percentage": 48,
+      "dry_matter_fat_percentage": 30,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Rahul",
+        "Benin",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "01/12/2025",
+      "batch_no": "MF 17/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 326,
+        "fat_percentage": 4.3,
+        "snf_percentage": 8.235,
+        "acidity": 0.135,
+        "ph": 6.89,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 74,
+        "fat_percentage": 0.2,
+        "snf_percentage": 9.04,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.3,
+        "snf_percentage": 10.66,
+        "acidity": 0.171,
+        "ph": 6.66,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 345,
+      "fat_percentage": 0.5,
+      "snf_percentage": 7.1,
+      "acidity": 0.126,
+      "ph": 5.8,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 1.3,
+      "total_rework_kg": 1.3
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 140,
+        "total_kgs": 28
+      },
+      "sku_1000g": {
+        "nos": 44,
+        "total_kgs": 44
+      },
+      "total_packed_weight_kg": 72,
+      "rework_kg": 7.859,
+      "pkg_waste_kg": 1.45,
+      "expiry_date": "16/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 79.859,
+      "yield_percentage": 19.34,
+      "fat_percentage": 9,
+      "moisture_percentage": 53.6,
+      "dry_matter_percentage": 46.4,
+      "dry_matter_fat_percentage": 32,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Rahul",
+        "Benin",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "02/12/2025",
+      "batch_no": "MF 18/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 326,
+        "fat_percentage": 4.3,
+        "snf_percentage": 8.235,
+        "acidity": 0.135,
+        "ph": 6.89,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 74,
+        "fat_percentage": 0.2,
+        "snf_percentage": 9.04,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.3,
+        "snf_percentage": 10.66,
+        "acidity": 0.171,
+        "ph": 6.66,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 345,
+      "fat_percentage": 0.5,
+      "snf_percentage": 7.1,
+      "acidity": 0.126,
+      "ph": 5.8,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 7.859,
+      "total_rework_kg": 7.859
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 113,
+        "total_kgs": 22.6
+      },
+      "sku_1000g": {
+        "nos": 48,
+        "total_kgs": 48
+      },
+      "total_packed_weight_kg": 70.6,
+      "rework_kg": 9.259,
+      "pkg_waste_kg": 0.386,
+      "expiry_date": "17/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 79.859,
+      "yield_percentage": 19.34,
+      "fat_percentage": 9,
+      "moisture_percentage": 53.6,
+      "dry_matter_percentage": 46.4,
+      "dry_matter_fat_percentage": 32,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Rahul",
+        "Benin",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "05/12/2025",
+      "batch_no": "04/12 (CMF)"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 341,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.32,
+        "acidity": 0.135,
+        "ph": 6.78,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 59,
+        "fat_percentage": 0.5,
+        "snf_percentage": 8.6,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.5,
+        "snf_percentage": 10.7,
+        "acidity": 0.135,
+        "ph": 6.59,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 348,
+      "fat_percentage": 0.4,
+      "snf_percentage": 10.6,
+      "acidity": 0.117,
+      "ph": 5.79,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 2.9,
+      "total_rework_kg": 2.9
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 202,
+        "total_kgs": 40.4
+      },
+      "sku_1000g": {
+        "nos": 44,
+        "total_kgs": 44
+      },
+      "total_packed_weight_kg": 84.4,
+      "rework_kg": 3.7,
+      "pkg_waste_kg": 0.798,
+      "expiry_date": "20/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 88.898,
+      "yield_percentage": 20.82,
+      "fat_percentage": 8.5,
+      "moisture_percentage": 59.66,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 36,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Emanuel",
+        "Benin"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "06/12/2025",
+      "batch_no": "05/12 MF"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 244,
+        "fat_percentage": 4.3,
+        "snf_percentage": 8.36,
+        "acidity": 0.135,
+        "ph": 6.71,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 56,
+        "fat_percentage": 0.5,
+        "snf_percentage": 8.6,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 312,
+        "fat_percentage": 3.3,
+        "snf_percentage": 11.16,
+        "acidity": 0.171,
+        "ph": 6.89,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 260,
+      "fat_percentage": 0.4,
+      "snf_percentage": 7.2,
+      "acidity": 0.126,
+      "ph": 5.68,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 3.7,
+      "total_rework_kg": 3.7
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.8,
+      "solution_ltrs": 25.6,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 3,
+        "total_kgs": 0.6
+      },
+      "sku_1000g": {
+        "nos": 68,
+        "total_kgs": 68
+      },
+      "total_packed_weight_kg": 68.6,
+      "rework_kg": 0.56,
+      "pkg_waste_kg": 0.179,
+      "expiry_date": "21/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 69.339,
+      "yield_percentage": 21.03,
+      "fat_percentage": 9,
+      "moisture_percentage": 55,
+      "dry_matter_percentage": 45,
+      "dry_matter_fat_percentage": 31,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Athul",
+        "Benin",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "08/12/2025",
+      "batch_no": "06/12 MF"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 171,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.07,
+        "acidity": 0.135,
+        "ph": 6.71,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 7.19,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 29,
+        "fat_percentage": 0,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 207,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.68,
+        "acidity": 0.153,
+        "ph": 6.58,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 167,
+      "fat_percentage": 0.4,
+      "snf_percentage": 7.6,
+      "acidity": 0.126,
+      "ph": 5.48,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.56,
+      "total_rework_kg": 0.56
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.3,
+      "solution_ltrs": 16.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 45,
+        "total_kgs": 45
+      },
+      "total_packed_weight_kg": 45,
+      "rework_kg": 0.8,
+      "pkg_waste_kg": 0.248,
+      "expiry_date": "23/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 46.048,
+      "yield_percentage": 21.97,
+      "fat_percentage": 9,
+      "moisture_percentage": 60,
+      "dry_matter_percentage": null,
+      "dry_matter_fat_percentage": null,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Athul",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "09/12/2025",
+      "batch_no": "07/12 MF"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 154,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.07,
+        "acidity": 0.135,
+        "ph": 6.71,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 7.5,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 33,
+        "fat_percentage": 0,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 187,
+        "fat_percentage": 3.4,
+        "snf_percentage": 11.23,
+        "acidity": 0.153,
+        "ph": 6.58,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 147,
+      "fat_percentage": 0.4,
+      "snf_percentage": 7.6,
+      "acidity": 0.126,
+      "ph": 5.48,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.8,
+      "total_rework_kg": 0.8
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.1,
+      "solution_ltrs": 13.7,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 41,
+        "total_kgs": 41
+      },
+      "total_packed_weight_kg": 41,
+      "rework_kg": 1.075,
+      "pkg_waste_kg": 0.285,
+      "expiry_date": "24/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 42.075,
+      "yield_percentage": 22.5,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 52.6,
+      "dry_matter_percentage": 47.4,
+      "dry_matter_fat_percentage": 30,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Athul",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "10/12/2025",
+      "batch_no": "08/12 MF"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 154,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.07,
+        "acidity": 0.135,
+        "ph": 6.71,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 7.5,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 33,
+        "fat_percentage": 0,
+        "snf_percentage": 8.52,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 187,
+        "fat_percentage": 3.4,
+        "snf_percentage": 11.23,
+        "acidity": 0.153,
+        "ph": 6.58,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 147,
+      "fat_percentage": 0.4,
+      "snf_percentage": 7.6,
+      "acidity": 0.126,
+      "ph": 5.48,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 1.075,
+      "total_rework_kg": 1.075
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 1.1,
+      "solution_ltrs": 13.7,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 40,
+        "total_kgs": 40
+      },
+      "total_packed_weight_kg": 40,
+      "rework_kg": 1.01,
+      "pkg_waste_kg": 0.324,
+      "expiry_date": "25/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 41.01,
+      "yield_percentage": 21.93,
+      "fat_percentage": 9.5,
+      "moisture_percentage": 58,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 34,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Athul",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "12/12/2025",
+      "batch_no": "09/12 MF"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 341,
+        "fat_percentage": 4.1,
+        "snf_percentage": 8.195,
+        "acidity": 0.135,
+        "ph": 6.7,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 59,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.6,
+        "snf_percentage": 10.72,
+        "acidity": 0.171,
+        "ph": 6.68,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 345,
+      "fat_percentage": 0.8,
+      "snf_percentage": 5.6,
+      "acidity": 0.117,
+      "ph": 5.69,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 3.9,
+      "total_rework_kg": 3.9
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 218,
+        "total_kgs": 43.6
+      },
+      "sku_1000g": {
+        "nos": 36,
+        "total_kgs": 36
+      },
+      "total_packed_weight_kg": 79.6,
+      "rework_kg": 4.9,
+      "pkg_waste_kg": 1.464,
+      "expiry_date": "27/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 85.964,
+      "yield_percentage": 19.87,
+      "fat_percentage": 9,
+      "moisture_percentage": 60,
+      "dry_matter_percentage": 40,
+      "dry_matter_fat_percentage": 33,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Rahul",
+        "Benin",
+        "Jishmon"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "15/11/2025",
+      "batch_no": "MF 07/11"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 333,
+        "fat_percentage": 4.2,
+        "snf_percentage": 8.34,
+        "acidity": 0.144,
+        "ph": 6.85,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 12,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 67,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.39,
+        "temp_celsius": 5
+      },
+      "cream": {
+        "quantity": 0,
+        "fat_percentage": 68
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 412,
+        "fat_percentage": 3.2,
+        "snf_percentage": 10.5,
+        "acidity": 0.153,
+        "ph": 6.68,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 338,
+      "fat_percentage": 0.1,
+      "snf_percentage": 7.1,
+      "acidity": 0.126,
+      "ph": 5.7,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 1.273,
+      "total_rework_kg": 1.273
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_200g": {
+        "nos": 1,
+        "total_kgs": 0.2
+      },
+      "sku_1000g": {
+        "nos": 83,
+        "total_kgs": 83
+      },
+      "total_packed_weight_kg": 83.2,
+      "rework_kg": 0.95,
+      "pkg_waste_kg": 0.357,
+      "expiry_date": "30/11/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 84.507,
+      "yield_percentage": 20.2,
+      "fat_percentage": 8.5,
+      "moisture_percentage": 58.3,
+      "dry_matter_percentage": 42,
+      "dry_matter_fat_percentage": 39,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.8
+    },
+    "production_team": {
+      "members": [
+        "Athul",
+        "Rafi",
+        "Emanuel",
+        "Rahul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "factory_name": "RHEMA DAIRY",
+      "report_type": "PANEER PRODUCTION REPORT",
+      "date": "16/12/2025",
+      "batch_no": "12/12 MF"
+    },
+    "input_ingredients": {
+      "raw_milk": {
+        "quantity_ltrs": 318,
+        "fat_percentage": 4.4,
+        "snf_percentage": 8.25,
+        "acidity": 0.135,
+        "ph": 6.75,
+        "temp_celsius": 5
+      },
+      "smp": {
+        "quantity_kg": 13,
+        "snf_percentage": 86
+      },
+      "skim_milk": {
+        "quantity_ltrs": 82,
+        "fat_percentage": 0.1,
+        "snf_percentage": 8.395,
+        "temp_celsius": 5
+      },
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.162,
+        "ph": 6.71,
+        "temp_celsius": 6
+      }
+    },
+    "whey_production": {
+      "quantity_ltrs": 349,
+      "fat_percentage": 0.5,
+      "snf_percentage": 7.5,
+      "acidity": 0.135,
+      "ph": 5.48,
+      "temp_celsius": 6
+    },
+    "rework_details": {
+      "cuttings_kg": 0.64,
+      "total_rework_kg": 0.64
+    },
+    "coagulant_details": {
+      "gm_per_liter": 5.4,
+      "quantity_kg": 2.5,
+      "solution_ltrs": 32.2,
+      "concentration_percentage": 8,
+      "temp_celsius": 80,
+      "coagulation_time_min": 7,
+      "holding_time_min": 2
+    },
+    "packing_details": {
+      "sku_1000g": {
+        "nos": 88,
+        "total_kgs": 88
+      },
+      "total_packed_weight_kg": 88,
+      "rework_kg": 0.78,
+      "pkg_waste_kg": 0.278,
+      "expiry_date": "31/12/2025"
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 89.058,
+      "yield_percentage": 21.4,
+      "fat_percentage": 9,
+      "moisture_percentage": 57.3,
+      "dry_matter_percentage": 43,
+      "dry_matter_fat_percentage": 32,
+      "milk_heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40,
+      "chilled_water_temp_celsius": 6,
+      "holding_time_hrs": 2.3,
+      "tablets_used_grams": 5.9
+    },
+    "production_team": {
+      "members": [
+        "Emanuel",
+        "Jishmon",
+        "Benin",
+        "Athul"
+      ],
+      "leader": "RAHUL RAJU",
+      "tally_entry_by": "Azad"
+    }
+  },
+  {
+    "report_metadata": {
+      "date": "17/12/2025",
+      "batch_no": "MF 13/12"
+    },
+    "input_ingredients": {
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.162,
+        "ph": 6.71
+      }
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 82.083,
+      "yield_percentage": 19.87,
+      "moisture_percentage": 57.3,
+      "heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40
+    }
+  },
+  {
+    "report_metadata": {
+      "date": "18/12/2025",
+      "batch_no": "MF 14/12"
+    },
+    "input_ingredients": {
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.162,
+        "ph": 6.71
+      }
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 80.89,
+      "yield_percentage": 19.58,
+      "moisture_percentage": 57.4,
+      "heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40
+    }
+  },
+  {
+    "report_metadata": {
+      "date": "19/12/2025",
+      "batch_no": "MF 15/12"
+    },
+    "input_ingredients": {
+      "total_paneer_milk": {
+        "quantity_ltrs": 413,
+        "fat_percentage": 3.4,
+        "snf_percentage": 10.43,
+        "acidity": 0.162,
+        "ph": 6.71
+      }
+    },
+    "manufacturing_particulars": {
+      "production_quantity_kg": 87.89,
+      "yield_percentage": 21.28,
+      "moisture_percentage": 57.4,
+      "heating_temp_celsius": 90,
+      "coagulation_temp_celsius": 85,
+      "pressing_time_min": 40
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "batch_metadata": { "date": "09/09/2025", "batch_no": "03/09 (MF)" },
+  "inputs": {
+    "total_milk_ltrs": 412,
+    "fat_pct": 3.55,
+    "snf_pct": 10.46,
+    "ph": 6.52,
+    "smp_kg": 12
+  },
+  "outcomes": {
+    "production_qty_kg": 79.500,
+    "yield_pct": 19.12,
+    "final_fat_pct": 8.6,
+    "moisture_pct": 51.6
+  }
+}

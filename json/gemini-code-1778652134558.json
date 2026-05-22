@@ -1,0 +1,90 @@
+{
+  "report_metadata": {
+    "factory_name": "RHEMA DAIRY",
+    "report_type": "PANEER PRODUCTION REPORT",
+    "date": "20/11/2025",
+    "batch_no": "MF 10/11"
+  },
+  "input_ingredients": {
+    "raw_milk": {
+      "quantity_ltrs": 341,
+      "fat_percentage": 4.1,
+      "snf_percentage": 8.07,
+      "acidity": 0.144,
+      "ph": 6.69,
+      "temp_celsius": 5
+    },
+    "smp": {
+      "quantity_kg": 13.500,
+      "snf_percentage": 86
+    },
+    "skim_milk": {
+      "quantity_ltrs": 59,
+      "fat_percentage": 0.1,
+      "snf_percentage": 8.39,
+      "temp_celsius": 5
+    },
+    "total_paneer_milk": {
+      "quantity_ltrs": 413.500,
+      "fat_percentage": 3.4,
+      "snf_percentage": 10.68,
+      "acidity": 0.144,
+      "ph": 6.69,
+      "temp_celsius": 6
+    }
+  },
+  "whey_production": {
+    "quantity_ltrs": 341,
+    "fat_percentage": 0.5,
+    "snf_percentage": 5.2,
+    "acidity": 0.117,
+    "ph": 5.58,
+    "temp_celsius": 6
+  },
+  "rework_details": {
+    "cuttings_kg": 2.410,
+    "total_rework_kg": 2.410
+  },
+  "coagulant_details": {
+    "gm_per_liter": 5.4,
+    "quantity_kg": 2.500,
+    "solution_ltrs": 32.2,
+    "concentration_percentage": 8,
+    "temp_celsius": 80,
+    "coagulation_time_min": 7,
+    "holding_time_min": 2
+  },
+  "packing_details": {
+    "sku_200g": {
+      "nos": 56,
+      "total_kgs": 11.200
+    },
+    "sku_1000g": {
+      "nos": 71,
+      "total_kgs": 71
+    },
+    "total_packed_weight_kg": 82.200,
+    "rework_kg": 2.780,
+    "pkg_waste_kg": 0.831,
+    "expiry_date": "05/12/2025"
+  },
+  "manufacturing_particulars": {
+    "production_quantity_kg": 85.811,
+    "yield_percentage": 20.16,
+    "fat_percentage": 9,
+    "moisture_percentage": 57.3,
+    "dry_matter_percentage": 43,
+    "dry_matter_fat_percentage": 34,
+    "milk_heating_temp_celsius": 90,
+    "coagulation_temp_celsius": 85,
+    "pressing_time_min": 40,
+    "chilled_water_temp_celsius": 6,
+    "holding_time_hrs": 2.30,
+    "tablets_used_grams": 5.9
+  },
+  "production_team": {
+    "members": ["Emanuel", "Rafi", "Rahul"],
+    "leader": "RAHUL RAJU",
+    "tally_entry_by": "Azad"
+  }
+}

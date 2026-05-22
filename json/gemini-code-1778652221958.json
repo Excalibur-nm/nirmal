@@ -1,0 +1,23 @@
+{
+  "report_metadata": {
+    "date": "17/12/2025",
+    "batch_no": "MF 13/12"
+  },
+  "input_ingredients": {
+    "total_paneer_milk": {
+      "quantity_ltrs": 413,
+      "fat_percentage": 3.4,
+      "snf_percentage": 10.43,
+      "acidity": 0.162,
+      "ph": 6.71
+    }
+  },
+  "manufacturing_particulars": {
+    "production_quantity_kg": 82.083,
+    "yield_percentage": 19.87,
+    "moisture_percentage": 57.3,
+    "heating_temp_celsius": 90,
+    "coagulation_temp_celsius": 85,
+    "pressing_time_min": 40
+  }
+}
